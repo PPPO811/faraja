@@ -176,7 +176,26 @@ nav {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   border: 0;
+}/* Style pour le bouton flottant */
+.contact-button {
+    position: fixed;
+    bottom: 20px; /* 20 pixels depuis le bas */
+    right: 20px; /* 20 pixels depuis la droite */
+    background-color: #06d050; /* Couleur bleue */
+    color: white; /* Texte blanc */
+    padding: 15px 25px; /* Espacement interne */
+    border-radius: 30px; /* Bordure arrondie */
+    text-decoration: none; /* Pas de soulignement */
+    font-weight: bold; /* Texte en gras */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Ombre légère */
+    transition: background-color 0.3s; /* Animation au survol */
+    z-index: 100;
 }
+
+.contact-button:hover {
+    background-color: #06d050c1; /* Couleur plus foncée au survol */
+}
+
 
 
 .section {
@@ -194,7 +213,6 @@ nav {
   background-size: cover;
   position: relative;
   z-index: 1;
-  max-width: 760px;
 }
 
 .section-hero::before {
